@@ -40,6 +40,9 @@ start_service() {
 
     # 2. 创建必要的工作目录和缓存目录
     mkdir -p -m 755 "${workdir}" "${cachedir}"
+    
+    # 创建socket目录
+    mkdir -p -m 0755 /var/run/mpd
 
     # 3. 创建 myMPD 配置目录 (myMPD 从 ${workdir}/config/ 读取独立配置文件)
     mkdir -p -m 755 "${workdir}/config"
